@@ -1,0 +1,8 @@
+Parametric model (LaTeX-ready):
+\[ x(t) = t\cos(\theta) - e^{M|t|}\sin(0.3t)\sin(\theta) + X,\ y(t) = 42 + t\sin(\theta) + e^{M|t|}\sin(0.3t)\cos(\theta) \]
+
+Estimated parameters:
+Angle (degrees): 28.118423
+M coefficient:   0.02138896
+Shift X:         54.900317
+L1 loss:         37865.093838
